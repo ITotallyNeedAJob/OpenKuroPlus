@@ -39,6 +39,7 @@ Output: `build/libs/openkuroplus-mc26.1.2-1.0.0.jar`
 
 ## credits
 - andrewknows,for leaking le jars
+- @l4r3 on dc,helping me remap ig
 - **iqea community** — the reason this repo exists
 - **vineflower** — for the stack overflow. someone had to say it.
 
